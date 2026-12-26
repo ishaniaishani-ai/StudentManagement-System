@@ -1,0 +1,5 @@
+Student management system
+
+Name : Abhi
+USN : 4GW25cs005
+Department : CSE
